@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lugar Seguro da Gaby</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="orb orb-a"></div><div class="orb orb-b"></div><div class="grain"></div>
+  <header class="topbar">
+    <div class="brand"><span class="logo">G</span><div><strong>Lugar Seguro</strong><small>feito com carinho por Rafihx</small></div></div>
+    <nav><a href="#inicio">Início</a><a href="#corpo">Corpo</a><a href="#chat">Mensagens</a><a href="#jogos">Jogos</a><a href="#final">Final</a></nav>
+  </header>
+  <main>
+    <section id="inicio" class="hero panel reveal">
+      <p class="eyebrow">um cantinho sem cobrança</p>
+      <h1>Gaby, aqui você pode respirar quando a semana pesar.</h1>
+      <p class="lead">Esse site não tenta apagar suas dores. Ele só te lembra, com carinho, que nenhuma dor diminui o quanto você é importante, forte e amada.</p>
+      <div class="actions"><a class="btn primary" href="#corpo">Começar</a><button class="btn ghost" id="secretBtn">Mensagem escondida</button></div>
+      <p class="secret-text" id="secretText">Você não precisa ser perfeita para merecer cuidado. Você já merece.</p>
+      <div class="chips"><span>ansiedade</span><span>cansaço</span><span>dor</span><span>carinho</span><span>descanso</span></div>
+    </section>
+
+    <section class="section reveal"><h2>Como funciona</h2><div class="cards"><article><b>01</b><h3>Clique onde dói</h3><p>Um corpo interativo revela mensagens para cabeça, peito, coração, mãos, barriga e pernas.</p></article><article><b>02</b><h3>Responda mensagens</h3><p>Um chat inspirado em conversa deixa você enviar apoio, abraço e esperança.</p></article><article><b>03</b><h3>Jogue com carinho</h3><p>Roleta, escolhas e caça-palavras liberam mensagens escondidas.</p></article></div></section>
+
+    <section id="corpo" class="section reveal"><div class="title-row"><div><p class="eyebrow">corpo interativo</p><h2>Clique na parte que hoje mais pesa.</h2></div><span class="badge">sem imagens</span></div><div class="body-layout panel"><div class="body-map">
+      <button class="body-part head" data-msg="Sua cabeça pode estar cheia, mas você não precisa resolver tudo de uma vez. Um pensamento por vez, uma respiração por vez.">Cabeça</button>
+      <button class="body-part chest" data-msg="Se o peito apertar, lembra: essa sensação passa. Você continua segura, importante e amada.">Peito</button>
+      <button class="body-part heart" data-msg="Seu coração já aguentou muita coisa. Mesmo cansado, ele ainda merece receber carinho.">Coração</button>
+      <button class="body-part hands" data-msg="Suas mãos fazem tanto por tanta gente. Hoje elas também merecem descanso.">Mãos</button>
+      <button class="body-part belly" data-msg="Quando a ansiedade mexe com tudo por dentro, tente voltar para o agora. Você não está sozinha.">Barriga</button>
+      <button class="body-part legs" data-msg="Mesmo cansadas, suas pernas te trouxeram até aqui. Isso também é vitória.">Pernas</button>
+      <div class="silhouette"><div></div></div>
+    </div><div class="message-card"><h3 id="bodyTitle">Toque em uma parte</h3><p id="bodyMsg">Cada clique revela uma mensagem feita para acolher suas dores sem julgar o que você sente.</p></div></div></section>
+
+    <section id="chat" class="section reveal"><p class="eyebrow">mensagens positivas</p><h2>Conversa de acolhimento</h2><div class="phone panel"><div class="phone-head"><span class="avatar">G</span><div><b>Gaby</b><small>online no lugar seguro</small></div></div><div class="chat" id="chatBox"></div><div class="reply-row"><button data-reply="carinho">Enviar carinho</button><button data-reply="abraco">Abraço virtual</button><button data-reply="esperanca">Esperança</button></div></div></section>
+
+    <section id="jogos" class="section reveal"><p class="eyebrow">jogos leves</p><h2>Jogos que revelam mensagens</h2><div class="games"><div class="game panel"><h3>Roleta do carinho</h3><div class="wheel" id="wheel">?</div><button class="btn primary" id="spin">Girar</button><p id="wheelMsg">Você tem mensagens esperando por você.</p></div><div class="game panel"><h3>Como você está?</h3><div class="mood-grid"><button data-mood="cansada">Cansada</button><button data-mood="ansiosa">Ansiosa</button><button data-mood="com dor">Com dor</button><button data-mood="melhor">Um pouco melhor</button></div><p id="moodMsg">Escolha uma opção para desbloquear uma resposta.</p></div><div class="game panel"><h3>Palavras escondidas</h3><p>Toque nas palavras que aparecerem.</p><div id="wordArea" class="word-area"></div><p id="wordMsg">Encontre 5 palavras.</p></div></div></section>
+
+    <section class="section reveal"><p class="eyebrow">cartas da semana</p><h2>Uma carta para cada dia</h2><div class="letters" id="letters"></div></section>
+
+    <section id="final" class="section final panel reveal"><h2>Para quando você chegar ao fim</h2><p>Gaby, eu sei que tem dor que não some com uma mensagem, cansaço que não passa em minutos e dias que parecem grandes demais. Mas eu quero que você lembre: você não é um peso. Você é alguém que merece cuidado nos dias bons e nos dias difíceis.</p><p>Enquanto eu puder, quero ser um abraço em forma de presença, uma palavra calma quando tudo parecer barulhento e um lembrete de que você é muito mais do que a semana difícil que está vivendo.</p><button class="btn primary" id="loveBtn">Revelar final secreto</button><h3 id="loveText"></h3></section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
